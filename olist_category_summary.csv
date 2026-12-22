@@ -1,0 +1,16 @@
+category,orders,total_revenue,revenue_rank,avg_review_score,late_rate_pct
+health_beauty,8647,1233132.0,1,4.19,9.1
+watches_gifts,5493,1165899.0,2,4.07,8.3
+bed_bath_table,9272,1023435.0,3,3.92,8.4
+sports_leisure,7529,954674.0,4,4.17,7.4
+computers_accessories,6529,888614.0,5,3.99,7.8
+furniture_decor,6307,711928.0,6,3.95,8.4
+housewares,5743,615629.0,7,4.11,6.5
+cool_stuff,3559,610204.0,8,4.19,6.8
+auto,3809,578849.0,9,4.12,8.3
+toys,3803,471097.0,10,4.21,7.4
+garden_tools,3448,470495.0,11,4.08,8.0
+baby,2809,400422.0,12,4.08,8.8
+perfumery,3086,390145.0,13,4.22,7.3
+telephony,4093,309860.0,14,3.99,8.3
+office_furniture,1254,268154.0,15,3.51,8.9
