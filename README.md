@@ -7,7 +7,10 @@ End-to-end analysis of 96,478 Olist e-commerce orders examining delivery delays 
 
 ## Project Overview
 
-An end-to-end data analytics pipeline examining 96,478 delivered orders from the Olist Brazilian E-Commerce Dataset (2016–2018). Approaching commercial operations through a quantitative behavioral lens, this project measures how delivery delays affect customer satisfaction, regional service equity, and repeat-purchasing behavior.
+An end-to-end data analytics pipeline examining 96,478 delivered orders from the Olist Brazilian E-Commerce Dataset (2016–2018). Approaching commercial operations through a quantitative behavioural lens, this project measures how delivery delays affect customer satisfaction, regional service equity, and repeat-purchasing behaviour.
+
+[![Olist Executive Dashboard Preview](dashboard/dashboard_preview.png)](https://public.tableau.com/views/OlistE-CommerceLogisticsCustomerRetention/Dashboard1?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
 
 ## Key Findings
 
@@ -38,7 +41,8 @@ An end-to-end data analytics pipeline examining 96,478 delivered orders from the
 
    • Designed a single-page executive dashboard featuring KPI cards, a dual-axis delay-cliff combo chart, a regional late-delivery map of Brazil, and top-revenue product categories colored by customer satisfaction.
   
-	• **View the live interactive dashboard:**  https://public.tableau.com/views/OlistE-CommerceLogisticsCustomerRetention/Dashboard1?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+	• **View the live interactive dashboard:**  (https://public.tableau.com/views/OlistE-CommerceLogisticsCustomerRetention/Dashboard1?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
 
 
 ## Actionable Recommendations
